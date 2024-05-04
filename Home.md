@@ -20,7 +20,7 @@ Welcome to the Writing-sample-2 wiki!
 [nickg001.ng@gmail.com](mailto:nickg001.ng@gmail.com)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=aS5ZdypKsZE">
-         <img src="https://img.youtube.com/vi/v=aS5ZdypKsZE/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=RuGmc662HDg&list=PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW">
+         <img src="https://img.youtube.com/vi/v=RuGmc662HDg&list=PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW/0.jpg" style="width:100%;">
       </a>
 </div>
