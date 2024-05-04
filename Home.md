@@ -15,3 +15,4 @@ Here is my Text
 ## Heading 2
 ### Heading 3
 Welcome to the Writing-sample-2 wiki!
+[nickg001.ng@gmail.com](mailto:nickg001.ng@gmail.com)
