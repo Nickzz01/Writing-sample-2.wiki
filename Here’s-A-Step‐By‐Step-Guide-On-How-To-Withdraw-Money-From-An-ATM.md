@@ -29,6 +29,21 @@
 ## Step 10: Collect Your Card and Receipt.
 1. The machine will prompt you to take your ATM card. Always remove your card before leaving.
 2. If you select the option to receive a receipt, the machine will print and offer it. Take the receipt if you need proof of the transaction, otherwise, it will be automatically discarded after a few moments.
+## Step 11: End the Transaction.
+1. Once you’ve taken your card and cash, the ATM will return to the welcome screen or prompt you to remove your card if you haven't already.
+2. If using an ATM inside a bank or other indoor location, be cautious and aware of your surroundings while exiting the machine.
+## Step 12: Keep Your Receipt and Money Safe.
+1. Store your cash and receipt in a safe place.
+2. If you withdraw a large sum of money, take extra care of your belongings.
+## Additional Tips:
+
+| **Information type** | **Description** |
+ --- | ---
+| Be Aware of Fees | Some ATMs charge fees, especially if you are withdrawing from a machine outside of your bank's network. Always check for fee warnings before proceeding." |
+| Security | Always be cautious about your surroundings when using an ATM, especially at night. If anything seems suspicious, consider using a different machine or canceling the transaction." |
+| If the ATM Malfunctions |  If the machine doesn’t dispense money or keeps your card, contact your bank’s customer support immediately to resolve the issue. |
+
+
 
 
 
