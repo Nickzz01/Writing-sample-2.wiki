@@ -29,7 +29,7 @@ Chip Creator™ is a cutting-edge floor planning tool designed for Integrated Ci
 
 ## Configure Design Settings
 
-1.Click:
+1. Click:
 
 | Settings> | Design Preferences|
 --- | --- |
