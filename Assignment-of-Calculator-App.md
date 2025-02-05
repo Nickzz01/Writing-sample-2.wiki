@@ -14,3 +14,8 @@ The multiplication feature lets you multiply two or more numbers. The app gives 
 **Input:** `50 / 5` 
 **Output:** =`10`
 ### Additional Features
+1. It works with decimal numbers:`2.5 * 4 = 10`
+2. It lets you multiply negative numbers.: `-3 * 6 = -18`
+3. It lets you store results for future calculations.
+5. It handles large number calculations for finance or science.
+
