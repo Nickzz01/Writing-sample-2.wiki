@@ -1,47 +1,50 @@
 # Calculator App: Multiplication and Division Features
-## Introduction.
-You can use the Calculator App for basic math functions like multiplication and division. These tools help you do quick and correct calculations. This guide shows you how to use these tools in the desktop app.
+
+## Overview
+
+The Calculator App gives accurate and efficient multiplication and division functions. User can multiply and divide numbers for smooth and precise calculations. These features support both basic and advanced math, making the app useful for both daily and professional tasks.
+
+## Introduction
+
+This document provides details about the Multiplication and Division feature of the Calculator Application. These features help you to perform quick and precise calculations.
  
-<img src="https://fvsch.com/articles/calculators/calculator-result.png" style="width:100%;">
-      </a>
+![Calculator Application](./images/calculator.png)
 
 ## Multiplication Feature
-### Functionality
-The multiplication feature lets you multiply two or more numbers. The app gives accurate results and works with large numbers. You can use it for math and money calculations.
-### How to Use.
- 1. Open the Calculator App.
- 2. Enter the first number (dividend).
- 3. Click the '/' (division) button or press.
- 4. Enter the second number (divisor).
- 5. Press `=` to display the result.
-### Example
-**Input:** `50 / 5`
 
-**Output:** =`10`
-### Additional Features.
-1. It works with decimal numbers
-2. It lets you multiply negative numbers.
-3. It lets you store results for future calculations.
-5. It handles large number calculations for finance or science.
-## Division Feature.
-### Functionality.
-The division feature lets you divide one number by another. The app prevents dividing by zero and shows an error message if you try. You can use it for math, statistics, and financial problems.
-### How to Use.
+### Functionality
+The multiplication feature lets you multiply numbers. The app gives accurate results and works with large numbers up to Twelve digits. Users can use it for math and money calculations.
+
+### Steps to Perform Multiplication
+
+ 1. Open the Calculator App.
+ 2. Enter the first number.
+ 3. Select the action to be performed. In the case of multiplication, the user should select **"X"**.
+ 4. Enter the second number.
+ 5. Click **"="** to display the result.
+
+## Division Feature
+
+### Functionality
+The division feature allows you divide one number by another. The app prevents dividing by zero and shows an error message if you try. 
+
+### Steps to Perform Devision
+
 1. Open the Calculator App.
 2. Enter the first number (dividend).
-3. Click the `/` (division) button or press.
+3. Click the `/` (division) button.
 4. Enter the second number (divisor).
-5. Press `=` to display the result.
-### Example
-**Input:** `20 / 4`  
-**Output:** =`5`
+5. Click `=` to display the results.
+
 ### Additional Features
-1. It gives decimal results when needed.
-2. It works with negative numbers.
-3. It shows an error if you try to divide by zero.
-4. t gives results in fraction format when possible.
-5. It lets you divide multiple numbers in one expression.
-## Summary
-The Calculator App gives accurate and efficient multiplication and division functions. You can easily multiply and divide numbers for smooth and precise calculations. These features support both basic and advanced math, making the app useful for both daily and professional tasks.
+
+1. Decimal numbers are allowed
+2. Negative numbers can be multiplied.
+3. The user can access the calculation history.
+
+### Limitations
+
+1. The application can only handels calculations upto Twelve digits.
+2. The user can access calculation history only upto the last Ten calculations.
 
 
