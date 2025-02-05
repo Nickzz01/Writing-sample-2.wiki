@@ -37,5 +37,7 @@ The division feature lets you divide one number by another. The app prevents div
 3. It shows an error if you try to divide by zero.
 4. t gives results in fraction format when possible.
 5. It lets you divide multiple numbers in one expression.
+## Summary
+The Calculator App gives accurate and efficient multiplication and division functions. You can easily multiply and divide numbers for smooth and precise calculations. These features support both basic and advanced math, making the app useful for both daily and professional tasks.
 
 
