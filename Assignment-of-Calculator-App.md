@@ -8,7 +8,7 @@ The Calculator App gives accurate and efficient multiplication and division func
 
 This document provides details about the Multiplication and Division feature of the Calculator Application. These features help you to perform quick and precise calculations.
  
-![Calculator Application](./images/calculator.png)
+![image](https://github.com/user-attachments/assets/8b5d916d-d28a-44fc-a00d-d60027d736f2))
 
 ## Multiplication Feature
 
