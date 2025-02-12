@@ -35,7 +35,7 @@ In this section example on performing the steps to achieve the expected result.
 ## Reference
 ## Summary
 In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
+
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-* 
